@@ -150,3 +150,14 @@ streamlit run machine_failure_streamlit.py
 Five Machine Learning algorithms were implemented to predict machine failure.
 
 Among the five algorithms, Random Forest achieved the highest accuracy of 98.13%.
+
+## 👩‍💻 Author
+Akshaya
+
+## 🚀 Clone Repository
+
+To clone this repository, run the following command:
+
+```bash
+git clone https://github.com/Akshaya9746M/fraud-detection-analysis.git
+
